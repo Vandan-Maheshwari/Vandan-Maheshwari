@@ -90,7 +90,7 @@ Personal finance tracker
 ## 🧠 Problem Solving
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/Vandan_Maheshawri?theme=dark&font=Nunito&ext=heatmap"/>
+  <img src="https://leetcard.jacoblin.cool/Vandan_Maheshwari?theme=dark&font=Nunito&ext=heatmap"/>
 </p>
 
 ---
@@ -126,7 +126,11 @@ Personal finance tracker
 <!-- FOOTER -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=120&section=footer"/>
-</p>## Hi there 👋
+</p>
+<p align="center">
+  🚀 "We mature with error and problems not with years."    
+                                           -BY ME
+</p>
 
 <!--
 **Vandan-Maheshwari/Vandan-Maheshwari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
