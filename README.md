@@ -90,7 +90,7 @@ Personal finance tracker
 ## 🧠 Problem Solving
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/Vandan_Maheshwari?theme=dark&font=Nunito&ext=heatmap"/>
+  <!-- <img src="https://leetcard.jacoblin.cool/Vandan_Maheshwari?theme=dark&font=Nunito&ext=heatmap"/> -->
 </p>
 
 ---
